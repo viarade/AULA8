@@ -1,0 +1,9 @@
+.caixa {
+    display: flex;
+    background-color: pink;
+}
+
+.caixa div {
+    background-color: aqua;
+
+}
